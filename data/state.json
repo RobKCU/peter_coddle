@@ -1,5 +1,5 @@
 {
-  "next_index": 96,
+  "next_index": 97,
   "used_words": [
     "A Unicorn",
     "A Hippopotamus",
@@ -29,9 +29,10 @@
     "The Tower of London",
     "A Curate",
     "An Agitated Old Maid",
-    "A Stuffed Pig"
+    "A Stuffed Pig",
+    "A Fresh Waiter"
   ],
   "cycle": 1,
-  "last_posted_at": "2026-12-11T06:20:22",
-  "last_post_text": "95/143\n\nQuite a ceremony took place here in the olden times, whenever royalty entered the old city."
+  "last_posted_at": "2026-12-12T06:18:32",
+  "last_post_text": "96/143\n\nThe Mayor handed the sovereign the keys of the city and _A Fresh Waiter_."
 }
