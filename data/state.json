@@ -1,5 +1,5 @@
 {
-  "next_index": 100,
+  "next_index": 101,
   "used_words": [
     "A Unicorn",
     "A Hippopotamus",
@@ -31,9 +31,11 @@
     "An Agitated Old Maid",
     "A Stuffed Pig",
     "A Fresh Waiter",
-    "A String of Onions"
+    "A String of Onions",
+    "A Bad Liver",
+    "Some Baked Beans"
   ],
   "cycle": 1,
-  "last_posted_at": "2026-12-15T10:30:13",
-  "last_post_text": "99/143\n\nAt the depot there he saw the stuffed skin of a dog."
+  "last_posted_at": "2026-12-16T06:17:46",
+  "last_post_text": "100/143\n\nThe dog when alive used to carry _A Bad Liver_ in his mouth, and collect money from the passengers for _Some Baked Beans_ which sum went to a charitable institution."
 }
